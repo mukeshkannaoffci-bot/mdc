@@ -1,0 +1,262 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mukesh Kanna | Personal Website</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #00bcd4;
+      --bg: #f5faff;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--bg);
+      color: #333;
+      line-height: 1.7;
+    }
+
+    header {
+      background-color: var(--primary);
+      color: var(--white);
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+    }
+
+    nav li {
+      margin: 0 15px;
+    }
+
+    nav a {
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      position: relative;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+
+    nav a::after {
+      content: '';
+      width: 0;
+      height: 2px;
+      background: var(--accent);
+      position: absolute;
+      left: 0;
+      bottom: -5px;
+      transition: 0.3s;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 2rem auto;
+      background: var(--white);
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    section {
+      display: none;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    .section-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: flex-start;
+    }
+
+    .section-container img {
+      width: 100%;
+      max-width: 350px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .text-content {
+      flex: 1;
+      min-width: 250px;
+    }
+
+    h2 {
+      color: var(--primary);
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+      list-style: disc;
+    }
+
+    footer {
+      background-color: var(--primary);
+      color: var(--white);
+      text-align: center;
+      padding: 1rem 0;
+      margin-top: 3rem;
+    }
+
+    @media (max-width: 768px) {
+      .section-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>MUKESH KANNA</h1>
+    <nav>
+      <ul>
+        <li><a onclick="showSection('home')">Home</a></li>
+        <li><a onclick="showSection('hobbies')">My Hobby</a></li>
+        <li><a onclick="showSection('qualifications')">Qualifications</a></li>
+        <li><a onclick="showSection('activities')">Activities</a></li>
+        <li><a onclick="showSection('parents')">Parent's Details</a></li>
+        <li><a onclick="showSection('contact')">Contact Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home -->
+    <section id="home" class="active">
+      <div class="section-container">
+        <img src="mukesh.jpg" alt="Mukesh Kanna" />
+        <div class="text-content">
+          <h2>About Me</h2>
+          <p>Hello! I'm <strong>Mukesh Kanna</strong>, a passionate and determined student from the scenic hills of Munnar. I was born and brought up in this beautiful town, which instilled in me a deep appreciation for nature, simplicity, and hard work.</p>
+          <p>I completed my schooling at <strong>High Range School, Munnar</strong>, a Tata institution known for excellence in academics and discipline. I scored <strong>86%</strong> in 10th and <strong>93.4%</strong> in 12th, both under the CBSE board. Currently, I'm pursuing <strong>B.Com Hons with ACCA</strong> at <strong>Rajagiri College of Social Sciences</strong>, Kochi.</p>
+          <p>I’m deeply passionate about music and sports, and I’m always up for a challenge that allows me to grow personally and professionally.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hobbies -->
+    <section id="hobbies">
+      <div class="section-container">
+        <img src="music.jpg" alt="Hobbies">
+        <div class="text-content">
+          <h2>My Hobbies</h2>
+          <ul>
+            <li>🎸 Playing Guitar - My go-to for creativity and relaxation</li>
+            <li>🎧 Listening to Music - I enjoy, pop , and soft rock</li>
+            <li>🏏 Playing Cricket - Great way to stay active and bond with friends</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Qualifications -->
+    <section id="qualifications">
+      <div class="section-container">
+        <img src="study.jpg" alt="Qualifications">
+        <div class="text-content">
+          <h2>Qualifications</h2>
+          <ul>
+            <li>📘 10th Grade – High Range School, CBSE – <strong>86%</strong></li>
+            <li>📗 12th Grade – High Range School, CBSE – <strong>93.4%</strong></li>
+            <li>🎓 B.Com Hons with ACCA – Rajagiri College of Social Sciences</li>
+          </ul>
+          <p>My academic path has been focused, with an eye toward finance, commerce, and leadership development.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Activities -->
+    <section id="activities">
+      <div class="section-container">
+        <img src="activity.jpg" alt="Activities">
+        <div class="text-content">
+          <h2>Extra-Curricular Activities</h2>
+          <ul>
+            <li>🗣️ Public Speaking – School and college competitions</li>
+            <li>🏀 Basketball Captain – Led team to inter-school tournaments</li>
+            <li>🎤 Singing – Regular performer at events and fests</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parent's Details -->
+    <section id="parents">
+      <div class="section-container">
+        <div class="text-content">
+          <h2>Parent's Details</h2>
+          <ul>
+            <li>👨 Father: Mr. Manikandan – Works at KDHP Company, Munnar</li>
+            <li>👩 Mother: Mrs. Stelina – Works at KDHP Company, Munnar</li>
+          </ul>
+          <p>My parents are my biggest inspiration — their dedication and values guide me every day.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="section-container">
+        <img src="contact.jpg" alt="Contact Me">
+        <div class="text-content">
+          <h2>Contact Me</h2>
+          <p>📞 <strong>Phone:</strong> 8547719373</p>
+          <p>📧 <strong>Email:</strong> <a href="mailto:mukeshkannaoffci@gmail.com">mukeshkannaoffci@gmail.com</a></p>
+          <p>Let’s connect! Whether it's about collaboration, ideas, or just a friendly hello, I'm always open.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+    </div>
+  <footer>
+    <p>&copy; 2025 Mukesh Kanna. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('main section').forEach(sec => sec.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
